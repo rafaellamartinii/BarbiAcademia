@@ -109,7 +109,7 @@
 }
 
 .contact-card {
-  background: #f8f8f8;
+  background: #rgba(255, 255, 255, 0.9);
   border-radius: 20px;
   max-width: 900px;
   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
@@ -117,14 +117,14 @@
 
 .contact-card .form-control {
   border-radius: 12px;
-  border: 1px solid #ddd;
+  border: 1px solid #c6b6b6;
   padding: 20px 18px;
   font-size: 15px;
 }
 
 .contact-card .form-control:focus {
-  border-color: #c91136;
-  box-shadow: none;
+  border-color: #dedcdc;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.32);
 }
 
 .contact-card textarea.form-control {
