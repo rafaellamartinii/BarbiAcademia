@@ -64,7 +64,7 @@
 }
 
 .btn-about:hover {
-  background: #d92f59;
+  background: #c91136;
   color: #fff;
   text-decoration: none;
   transform: translateY(-2px);
@@ -92,7 +92,7 @@
 
 /* OPENING HOURS SECTION */
 .opening-hours-section {
-  background: linear-gradient(135deg, #ef426d 0%, #d92f59 100%);
+  background: linear-gradient(135deg, #cf1136 0%, #9d2525 100%);
   padding: 60px 15px;
   text-align: center;
 }
@@ -123,7 +123,7 @@
 }
 
 .contact-card .form-control:focus {
-  border-color: #ef426d;
+  border-color: #c91136;
   box-shadow: none;
 }
 
@@ -217,7 +217,7 @@
 
 .pricing-subtitle {
   display: inline-block;
-  color: #ef426d;
+  color: #c91136;
   font-size: 15px;
   font-weight: 800;
   letter-spacing: 1.6px;
@@ -260,11 +260,11 @@
 }
 
 .pricing-card-featured {
-  border-color: #ef426d;
+  border-color: #c91136;
 }
 
 .pricing-badge {
-  background: #ef426d;
+  background: #c91136;
   border-radius: 7px;
   color: #fff;
   font-size: 13px;
@@ -355,9 +355,9 @@
 
 .pricing-promo {
   align-self: center;
-  border: 1px solid #ef426d;
+  border: 1px solid #c91136;
   border-radius: 6px;
-  color: #ef426d;
+  color: #c91136;
   display: inline-flex;
   font-size: 13px;
   font-weight: 800;
@@ -389,9 +389,9 @@
 
 .pricing-features i {
   align-items: center;
-  border: 1px solid #ef426d;
+  border: 1px solid #c91136;
   border-radius: 50%;
-  color: #ef426d;
+  color: #c91136;
   display: inline-flex;
   flex: 0 0 16px;
   font-size: 11px;
@@ -403,9 +403,9 @@
 .btn-pricing {
   align-items: center;
   background: #fff;
-  border: 1px solid #ef426d;
+  border: 1px solid #c91136;
   border-radius: 7px;
-  color: #ef426d;
+  color: #c91136;
   display: inline-flex;
   font-size: 15px;
   font-weight: 800;
@@ -422,9 +422,15 @@
   width: 100%;
 }
 
-.btn-pricing:hover,
+.btn-pricing:hover {
+  background: #c91136;
+  color: #fff;
+  text-decoration: none;
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(201, 17, 54, 0.32);
+}
 .btn-pricing-featured {
-  background: #ef426d;
+  background: #c91136;
   color: #fff;
 }
 
@@ -452,7 +458,7 @@
 }
 
 .passport-option.active {
-  background: #ef426d;
+  background: #cf1136;
   border-color: #ef426d;
   color: #fff;
 }
@@ -535,7 +541,7 @@
 }
 
 .pricing-benefit i {
-  color: #ef426d;
+  color: #c91136;
   font-size: 44px;
   line-height: 1;
 }

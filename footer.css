@@ -12,6 +12,7 @@ footer {
   gap: 34px 42px;
   grid-template-columns: minmax(280px, 1.2fr) minmax(260px, 1fr);
   max-width: 1120px;
+  margin: 0 auto;
 }
 
 .footer-brand-wrapper {
@@ -19,6 +20,7 @@ footer {
   display: flex;
   gap: 28px;
   min-width: 0;
+  
 }
 
 .footer-logo-link {
@@ -35,7 +37,7 @@ footer {
 .footer-logo {
   display: block;
   height: auto;
-  max-height: 52px;
+  max-height: 60px;
   max-width: 82px;
   object-fit: contain;
   width: auto;
@@ -73,6 +75,8 @@ footer {
 .footer-sponsors {
   display: flex;
   gap: 8px;
+  flex-wrap: nowrap;
+  justify-content: flex-end;
 }
 
 .sponsor-link {
@@ -88,7 +92,7 @@ footer {
     background 0.25s ease,
     border-color 0.25s ease,
     transform 0.25s ease;
-  width: 251px;
+  width: 205px;
 }
 
 .sponsor-logo {
@@ -143,8 +147,8 @@ footer {
 }
 
 .footer-social a:hover {
-  background: #ef426d;
-  border-color: #ef426d;
+  background: #c91136;
+  border-color: #c91136;
   color: #fff;
   transform: translateY(-2px);
 }
@@ -176,7 +180,7 @@ footer {
 
   .footer-brand-wrapper {
     flex-direction: column;
-    gap: 18px;
+    gap: 20px;
   }
 
   .footer-info {
@@ -193,7 +197,7 @@ footer {
 
   .sponsor-link {
     padding: 7px 10px;
-    width: 212px;
+    width: 190px;
   }
 
   .sponsor-logo {
