@@ -75,8 +75,8 @@ footer {
 .footer-sponsors {
   display: flex;
   gap: 8px;
-  flex-wrap: nowrap;
-  justify-content: flex-end;
+  flex-wrap: wrap;
+  justify-content: center;
 }
 
 .sponsor-link {
@@ -190,19 +190,21 @@ footer {
     padding-top: 18px;
   }
 
-  .footer-sponsors {
-    flex-wrap: wrap;
-    gap: 12px;
-  }
-
   .sponsor-link {
     padding: 7px 10px;
     width: 190px;
   }
 
   .sponsor-logo {
-    height: 66px;
+    height: 60px;
     max-width: 192px;
     width: 192px;
   }
 }
+
+  @media (min-width: 992px) {
+    .footer-sponsors {
+      justify-content: flex-end; /* Joga os parceiros de volta para a direita no PC */
+      flex-wrap: nowrap;         /* Mantém em linha reta sem quebrar */
+    }
+  }

@@ -39,6 +39,13 @@
   }
 }
 
+@media (min-width: 992px) {
+  .footer-sponsors {
+    justify-content: flex-end !important; /* Joga os parceiros de volta para a direita no PC */
+    flex-wrap: nowrap;
+  }
+}
+
 @media (min-width: 1024px) {
   .carousel-item {
     height: 500px;
